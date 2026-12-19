@@ -59,7 +59,7 @@
 | Projet | Ce que ça montre | Stack |
 |---|---|---|
 | [**Free5GC & UERANSIM sur Kubernetes**](https://github.com/soheibihaddaden/Deploiement_Free5GC_UERANSIM_sur_Kubernetes) | Cœur 5G SA complet sur cluster Kind : enregistrement UE, session PDU, PFCP, GTP-U, NAT vers Internet | Kubernetes · Helm · Kind · Linux |
-| [**Cafe-App-CICD**](https://github.com/soheibihaddaden/Cafe-App-CICD) | Pipeline Jenkins : build image taggée par commit → push Docker Hub → déploiement Kubernetes via Ansible | Jenkins · Docker · Ansible · K8s |
+| [**App-CICD**](https://github.com/soheibihaddaden/Cafe-App-CICD) | Pipeline Jenkins : build image taggée par commit → push Docker Hub → déploiement Kubernetes via Ansible | Jenkins · Docker · Ansible · K8s |
 | [**MoniPod**](https://github.com/soheibihaddaden/MoniPod) | Supervision d'uptime de sites/API : worker de checks HTTP, API, tableau de bord | Flask · PostgreSQL · Nginx · Compose |
 | [**simulate_network**](https://github.com/soheibihaddaden/simulate_network) | Interpréteur de topologie réseau (CLI + web) : nœuds, liens, latences, ping simulé — [démo en ligne](https://simulatenetworkgit-qsf7av5qgm9tx8bvqx8qi4.streamlit.app/) | Python · NetworkX · Streamlit · Typer |
 | [**api-helpdesk**](https://github.com/soheibihaddaden/api-helpdesk) · [**api-gestion-conges**](https://github.com/soheibihaddaden/api-gestion-conges) · [**api-gestion-stock**](https://github.com/soheibihaddaden/api-gestion-stock) | API REST conteneurisées : JWT, rôles, machine à états, tests | FastAPI · PostgreSQL · Docker · pytest |
