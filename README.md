@@ -59,7 +59,7 @@
 | Projet | Ce que ça montre | Stack |
 |---|---|---|
 | [**Free5GC & UERANSIM sur Kubernetes**](https://github.com/soheibihaddaden/Deploiement_Free5GC_UERANSIM_sur_Kubernetes) | Cœur 5G SA complet sur cluster Kind : enregistrement UE, session PDU, PFCP, GTP-U, NAT vers Internet | Kubernetes · Helm · Kind · Linux |
-| [**App-CICD**](https://github.com/soheibihaddaden/Cafe-App-CICD) | Pipeline Jenkins : build image taggée par commit → push Docker Hub → déploiement Kubernetes via Ansible | Jenkins · Docker · Ansible · K8s |
+| [**App-CICD**](https://github.com/soheibihaddaden/App-CICD) | Pipeline Jenkins : build image taggée par commit → push Docker Hub → déploiement Kubernetes via Ansible | Jenkins · Docker · Ansible · K8s |
 | [**api-stock-cicd**](https://github.com/soheibihaddaden/api-stock-cicd) | Pipeline CI/CD complet d'une API : lint, tests, build, scan de vulnérabilités, publication sur GHCR, staging puis production après validation manuelle, rollback automatique | GitHub Actions · Docker · Trivy · GHCR |
 | [**infra-aws-terraform-ansible**](https://github.com/soheibihaddaden/infra-aws-terraform-ansible) | Infra AWS en code : VPC, EC2 et RDS PostgreSQL (state S3), VM configurée par Ansible (Docker, Nginx HTTPS, UFW, fail2ban) ; dev et prod depuis les mêmes fichiers, testés sans compte AWS | Terraform · Ansible · AWS · Nginx |
 | [**k8s-gitops-monitoring**](https://github.com/soheibihaddaden/k8s-gitops-monitoring) | API sur Kubernetes déployée par ArgoCD (GitOps, app of apps) depuis un chart Helm ; Prometheus, dashboard Grafana et alertes si un pod tombe ; panne simulée et testée à chaque push | Kubernetes · Helm · ArgoCD · Prometheus · Grafana |
